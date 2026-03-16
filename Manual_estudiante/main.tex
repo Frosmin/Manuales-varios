@@ -1,0 +1,756 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage{geometry}
+\geometry{
+    top=35mm, bottom=30mm, left=25mm, right=25mm, headheight=35mm
+}
+
+\usepackage[utf8]{inputenc} % Asegura la codificación UTF-8
+\usepackage{graphicx}
+\usepackage{titling}
+\usepackage{enumerate}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{blindtext}
+\usepackage{lipsum}
+\usepackage[spanish]{babel}
+\pagestyle{fancy}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{bigstrut}
+\usepackage{lmodern}
+\usepackage{setspace}
+\usepackage{wrapfig}
+\usepackage{tikz}
+\usepackage{imakeidx}
+\usepackage{times}
+\definecolor{rosa}{RGB}{255, 146, 214}
+\definecolor{jaja}{RGB}{30, 41, 250}
+\definecolor{green}{RGB}{166,212,162}
+
+\lhead{
+    \includegraphics[width=0.35\linewidth]{logo_largo.png}
+}
+\rhead{
+    \textcolor{jaja}{\textbf{Agile Programming Innovators S.R.L.}}\\
+    No.1785, C/ J.C. Canedo, Cercado,\\
+    Cochabamba, Bolivia, 0000\\
+    E-mail: api.programming.company@gmail.com
+}
+\author{Agile Programming Innovators S.R.L.}
+\title{\textbf{Entregable de QA \\ API}}
+
+\include{format}
+\makeindex
+
+\begin{document}
+
+\begin{titlepage}
+    \begin{center}
+        \vspace*{1cm}
+
+        \includegraphics[width=0.4\textwidth]{logo.png}
+        
+        \vspace{1cm}
+        \Huge
+        \textbf{Manual de usuario}
+        
+        \small
+        Versión 6.2
+            
+            
+        \vspace{0.5cm}
+        \Large
+        \textbf{Agile Programming Innovators}        
+            
+        \vspace{1cm}
+               
+        \Large
+        Departamento de Informática y Sistemas\\
+        Universidad Mayor de San Simón\\
+        Cochabamba, Bolivia\\
+        Diciembre 2024
+
+        \vfill
+
+        \small
+        © Copyright 2024 by\\
+        \large
+        \textbf{The Institute of Software Engineering Workshop, TIS}\\
+       \textbf{ 354 Oquendo Street, Cochabamba, CB 0000, BO.}\\
+
+        \vspace{1cm}
+        
+       \small
+       \textit{Prohibida la reproducción total o parcial de esta publicación por cualquier medio,}\\
+       \textit{en un sistema electrónico de recuperación o de otro modo,}\\
+       \textit{sin autorización previa del editor.}\\
+            
+    \end{center}
+\end{titlepage}
+\newpage
+
+\tableofcontents
+\listoffigures
+% \listoftables
+\newpage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Introducción}
+
+    \subsection{Descripción de la audiencia}
+    
+    La audiencia prevista está compuesta por usuarios con experiencia previa en el desarrollo y uso de software. Se trata de un público más técnico, familiarizado con conceptos de programación, que busca información detallada sobre el funcionamiento interno del producto.
+
+    \subsubsection{Nivel de experiencia esperado}
+    \begin{itemize}
+        \item Se espera que el usuario tenga conocimientos intermedios o avanzados en desarrollo de software, manejo de bases de datos, y sistemas de control de versiones.
+        \item El usuario debería ser capaz de entender términos técnicos relacionados con flujo de trabajo en desarrollo ágil, además de poder interpretar código y documentación técnica.
+    \end{itemize}
+    
+    \subsubsection{Formación previa}
+    \begin{itemize}
+        \item Se asume que el usuario tiene formación en ciencias de la computación, ingeniería de software, o una carrera afín.
+        \item Experiencia en la implementación de sistemas similares y conocimiento de lenguajes de programación utilizados en el desarrollo del producto son recomendables. Usuarios con experiencia en frameworks o plataformas específicas también se beneficiarán de una mejor comprensión del producto.
+    \end{itemize}
+    
+   
+   
+
+    
+    \subsection{Instrucciones de reporte de problemas}
+
+    Si se encuentra algún problema relacionado con el funcionamiento del software o la documentación, te agradecemos que lo informes para poder solucionarlo de manera oportuna. Sigue las siguientes instrucciones para reportar problemas o sugerir mejoras:
+    \begin{itemize}
+        \item  Asegúrate de proporcionar una descripción detallada del problema. Incluye información sobre las acciones que realizaste antes de que ocurriera el error, los mensajes de error (si los hay), y el entorno en el que sucedió (sistema operativo, navegador, versión del software).
+        \item Si es posible, adjunta archivos de registro, capturas de pantalla o cualquier otra información relevante que nos ayude a reproducir y analizar el problema.
+        \item Si puedes, incluye una lista de pasos que sigues para reproducir el error.
+    \end{itemize}
+
+
+
+    
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%   DESDE AQUI ES EL CUERPO DEL DOCUMENTO %%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Operación Básica
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Estudiante}
+    Para acceder al sistema pasos 
+    \subsection{Registrar Estudiante}
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\linewidth]{registrar estudiante.png}
+        \caption{Registrarce como estudiante}
+    \end{figure}
+    
+    \subsubsection{Crear contraseña}
+   La contraseña es válida cuando tiene:
+    \begin{enumerate}
+     \item 
+    Al menos 8 caracteres
+     \item 
+    Al menos una letra mayúscula (A-\Z)
+     \item 
+    Al menos una letra minúscula (a-\z).
+     \item 
+    Al menos un número (0-9).
+     \item 
+    Al menos un carácter especial (Por ejemplo: !, @, \#, \$, \&, \*).
+     \item 
+    No permite el uso de espacios
+    \end{enumerate} 
+
+    los campos "Contraseña" y "Confirmar contraseña" tienen que ser iguales para poder continuar con el registro. \\
+
+    El correo usado tiene que ser una correo institucional de estudiante Ejemplo @est.umss.edu.
+    
+    
+    Todos los campos son reqeridos para poder continuar con el registro.
+     
+   
+   
+\subsection{Iniciar sesión}
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\linewidth]{iniciar sesion.png}
+        \caption{Iniciar sesión}
+    \end{figure}
+
+iniciar sesión cuenta con 2 campos donde se introduce el correo y la contraseña anterior mente creados 
+
+
+\subsection{Registrarse a un grupo TIS}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\linewidth]{n registrarse a un grupo empresa.png}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\linewidth]{Registrarse a un grupo TIS.png}
+        \caption{Registrarse a un grupo TIS}
+    \end{figure}
+La primera vez que se inicia sesión se puede registrarse a un grupo tis 
+donde se elige al Consultor TIS(Docente) y la gestión o grupo al que quieres pertenecer.
+
+
+
+\section{Grupo empresa}
+    
+\subsection{Crear grupo Empresa}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n crear empresa.png}
+    \end{figure}
+
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{crear grupo empresa.png}
+        \caption{Crear una grupo empresa}
+    \end{figure}
+Se puede crear una grupo empresa que cuanta con:
+\begin{itemize}
+    \item Nombre largo
+    \item Nombre corto
+    \item Correo electrónico
+    \item Dirección
+    \item Celular
+\end{itemize}
+  
+El contenido ingresado en el campo "Nombre largo" no excede los 32 caracteres de longitud.\\
+El contenido ingresado en el campo "Nombre corto" no excede los 8 caracteres de longitud.\\
+El campo "teléfono" solo permite ingresar caracteres numéricos.\\
+El contenido ingresado en el campo "teléfono" debe ser de 7 u 8 digitos.\\
+
+El Nombre largo, Nombre corto, celular, correo electrónico tiene que ser únicos, es decir que no fueron usados por ninguna otra Grupo empresa.
+
+
+\subsection{Invitar a la grupo empresa}
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{n invitar estud.png}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{invitar estu.png}
+        \caption{Invitar a la grupo empresa}
+    \end{figure}
+
+Se puede buscar al estudiante que se quiere invitar por su correo.
+Solo se puede invitar a otros estudiantes que pertenezcan al mismo periodo académico que tu.
+
+\subsection{Retirar invitaciones a estudiantes invitados}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{n restirar invi.png}
+    \end{figure}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{retirar invitaciones.png}
+        \caption{Retirar invitaciones}
+    \end{figure}
+Solo el representante de la grupo empresa puede retirar invitaciones a estudiantes que aun no la aceptaron 
+
+Para retirar la invitación se debe pulsar el icono del basurero.
+
+    
+\subsection{Aceptar/Rechazar invitaciones}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n ver invitaciones.png}
+    \end{figure}
+Una vez pulsado en aceptar/Rechazar se ve lo siguiente
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{ver invitaciones.png}
+    \end{figure}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{accpetar invitacion.png}
+        \caption{Aceptar/rechazar invitaciones a grupo empresa}
+    \end{figure}
+
+
+
+
+\subsection{Confirmar integrantes de grupo empresa}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n confirmar.png}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{confirmar integrantes.png}
+        \caption{Confirmar integrantes grupo empresa}
+    \end{figure}
+
+
+\subsection{Agregar planificación/Editar}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{n agregar planificaion.png}
+    \end{figure}
+
+Dependiendo de donde se encuentre si agregando una nueva planificación o editando la planificación ya existente Varia entre "agregar planificación" o "editar planificación"
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{crear planificaion.png}
+        \caption{Añadir/Editar planificación}
+    \end{figure}
+Se puede
+\begin{enumerate}
+    \item 
+    Registra diferentes hitos.
+    \item 
+Los campos "nombre de hito, fecha de inicio, fecha de fin y porcentaje de cobro" son campos obligatorios para el registro de cada hito.
+\item 
+El valor del campo "fecha de fin" de cada hito es mayor a la fecha del campo "fecha de inicio".
+\item 
+La lista de entregables de cada hito tiene al menos un entregable.
+\item 
+El nombre que identifica a los entregables tiene al menos 4 caracteres.
+\item 
+El nombre que identifica a los entregables tiene menos de 32 caracteres.
+\item 
+La suma de los porcentajes de cobro de todos los hitos no sobrepasan el total de 100%.
+\end{enumerate}
+
+
+
+\subsection{Ver planificaron}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{n ver planificaion.png}
+    \end{figure}
+    
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{ver planificaion.png}
+        \caption{Ver planificaron de grupo empresa}
+    \end{figure}
+
+
+\subsection{Resolver Evaluación}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{autoevalucion.png}
+        \caption{Resolver autoevaluación}
+    \end{figure}
+Todas las evaluaciones dadas por el docente se resuelven de la misma manera que es: Marcando las burbujas según la respuesta conveniente, al estar todas marcadas presione enviar.
+
+
+\subsubsection{Autoevaluación}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n autoevaluacion.png}
+        \caption{Navegación Resolver autoevaluación}
+    \end{figure}
+
+\subsubsection{Pares}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n pares.png}
+        \caption{Navegación Resolver Pares}
+    \end{figure}
+
+\subsubsection{Cruzada}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n cruzada.png}
+        \caption{Navegación Resolver Cruzada}
+    \end{figure}
+
+
+
+
+\subsubsection{Cerrar sesión}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{log out.png}
+    \end{figure}
+
+    Pulsar las tres barras esquina superior derecha ahi se encontrara la Cerrar sesión
+
+\subsubsection{Darse de baja}
+Abandonar el periodo académico teniendo la posibilidad de unirse a otro.
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{baja.png}
+        \caption{Darme de baja }
+    \end{figure}
+
+\newpage
+\subsubsection{Abandonar empresa}
+Para abandonar la empresa primer se tiene que entrar a detalles de la grupo empresa.
+Dando la posibilidad de unirse a otra grupo empresa.
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{abandonar empresa.png}
+        \caption{Abandonar la empresa}
+    \end{figure}
+
+
+\subsubsection{Expulsar miembro de la grupo empresa}
+Solo el encargado/creador pude expulsar miembros de su grupo empresa
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{expulsar.png}
+        \caption{Expulsar un miembro de la grupo empresa.}
+    \end{figure}
+
+    
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+
+    
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Docente
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Docente}
+
+\subsection{Registrar Docente}
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{registrar docente.png}
+        \caption{Registrarse como docente}
+    \end{figure}
+    
+    \subsubsection{Crear contraseña}
+   La contraseña es válida cuando tiene:
+    \begin{enumerate}
+     \item 
+    Al menos 8 caracteres
+     \item 
+    Al menos una letra mayúscula (A-\Z)
+     \item 
+    Al menos una letra minúscula (a-\z).
+     \item 
+    Al menos un número (0-9).
+     \item 
+    Al menos un carácter especial (Por ejemplo: !, @, \#, \$, \&, \*).
+     \item 
+    No permite el uso de espacios
+    \end{enumerate} 
+
+    los campos "Contraseña" y "Confirmar contraseña" tienen que ser iguales para poder continuar con el registro. \\
+
+    El correo usado tiene que ser una correo institucional de estudiante Ejemplo @fcyt.umss.edu.bo.
+    
+    
+    Todos los campos son reqeridos para poder continuar con el registro.
+     
+   
+   
+\subsection{Iniciar sesión}
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\linewidth]{inciar secion.png}
+    \end{figure}
+
+iniciar sesión cuenta con 2 campos donde se introduce el correo y la contraseña anterior mente creados 
+
+
+\subsection{Crear periodo académico}
+Para crear un periodo académico se pulsa el botón que tiene un + 
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{n periodo.png}
+    \end{figure}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{periodo.png}
+        \caption{Crear periodo académico}
+    \end{figure}
+
+    
+    \begin{itemize}
+        \item Fecha inicio y Fecha fin son el rango de tiempo que durara el periodo. El valor ingresado en el campo "Fecha Inicio" es una fecha anterior al valor del campo "Fecha Fin".
+        
+        \item Fecha inicio empresas y fecha fin empresas son el rango de tiempo que los estudiantes pueden crear sus empresas y enviarles
+
+        \item Fecha inicio planificación y fecha Fin planificación son el rango de tiempo que las empresas pueden enviar sus planificaciones, después de concluir este tiempo ya no se podrán enviar.
+
+        \item Fecha inicio Evaluación y fecha Fin Evaluación son el rango de tiempo que las empresas pueden realizar evaluaciones.
+    \end{itemize}
+
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{lista de periodos.png}
+    \end{figure}
+De esta forma un docente puede administrar varios periodos académicos
+\subsection{aceptar/rechazar solicitudes de creación GE}
+
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n solicitudes.png}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{ver solicitudes de creacion ge.png}
+    \end{figure}
+Lugar donde aparecen todas las solicitudes 
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{aceptar creacio de ge.png}
+    \end{figure}
+El docente/encargado tiene el poder de aceptar o rechazar la solicitud.
+
+
+
+
+
+\subsection{Seguimiento semanal de grupo empresa}
+
+
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{n seguimientp.png}
+    \end{figure}
+Se puede ver las GE que les toca seguimiento y en que días, si se pulsa la empresa te lleva a evaluar(seguimiento semanal) de dicha empresa 
+ \begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{lista seguimiento.png}
+    \end{figure}
+    Detalles de grupo empresa donde se encuentran 3 botones para hacer el seguimiento Ver planificación, Seguimiento semanal, Validación de hito
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{detalles.png}
+    \end{figure}
+
+
+
+
+
+\subsection{Ver planificación}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{detalles planificion.png}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{ver planificaion.png}
+        \caption{Ver planificacion docente }
+    \end{figure}
+
+
+
+
+\subsection{Seguimiento semanal}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{detalles seguimineto .png}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{seuimiento semanal 2.png}
+        \caption{Seguimiento semanal}
+    \end{figure}
+hay un botón para agregar entregables dinámicos según se requiera
+
+Un entregable dinámico es un entregable que se añadió después del periodo de planificación 
+
+
+\subsubsection{Validación de hito}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{detalles validacion.png}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{validacion hito.png}
+        \caption{Validar hito}
+    \end{figure}
+    
+    El campo “Resultados Observados” no permite el ingreso de valores numéricos mayores al valor ingresado en el campo “Resultados Esperados”.
+
+En cada fila existe un checkbox  en la columna "Carry Over", que al ser marcado cambia el color de su respectiva fila, con el fin de identificarlo como Carry Over, los Carry Overs se enviaran al siguiente hito.
+
+
+
+
+\subsection{Crear plantilla de evaluación}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n plantilla.png}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{crear plantilla.png}
+        \caption{Crea plantilla de evaluación}
+    \end{figure}
+
+\begin{enumerate}
+    \item El nombre de la plantilla no es válido si este coincide con el nombre de una plantilla registrada con anterioridad.
+    \item 
+
+Los criterios creados no son válidos cuando tienen el mismo nombre entre sí.
+\item 
+Los nombres de los parámetros creados no son válidos cuando tienen los mismos para un mismo criterio.
+\item 
+No se permite registrar la plantilla si no se ha creado por lo menos un criterio de evaluación.
+\item 
+No se permite registrar la plantilla si no se ha creado por lo menos dos parámetros para cada criterio creado..
+\item 
+Los parámetros pueden reordenarse arrastrándolos entre sí.
+\item 
+No se permite arrastrar elementos de la lista de parámetros a otros criterios de evaluación.
+\item 
+La cantidad máxima de parámetros para cada criterio es de 10 parámetros.
+\end{enumerate}
+
+
+
+\subsection{Crear evaluación}
+Sirve para Crear una evaluaciones que los estudiantes responderán.\\
+Anteriormente tienes que haber creado una plantilla de preguntas.
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{n crear evaluacion.png}
+    \end{figure}
+    
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{Crear evaluacion.png}
+        \caption{Crear evaluación}
+    \end{figure}
+
+\begin{enumerate}
+    \item La fecha de inicio es válida cuando es menor o igual a la fecha de fin.
+
+\item 
+Las fechas de inicio y de fin no son fechas válidas si son anteriores a la fecha actual.
+\item 
+Las fechas de inicio y de fin no son fechas válidas si se ingresan valores mayores a la fecha de fin del periodo académico.
+\item 
+Cuando la fecha de inicio y fecha de fin son en el mismo día, la hora de inicio es válida si es menor a la hora de fin de la evaluación.
+\item 
+No permite habilitar una evaluación si ya existe otra habilitada del mismo tipo.
+\item 
+Se envía una notificación al correo de los estudiantes cuando el docente crea un evaluación.
+\end{enumerate}
+
+
+
+\subsection{Ver Reporte de evaluaciones semanales}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{n ver resportes.png}
+    \end{figure}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{verReportes.png}
+        \caption{reporte semanales}
+    \end{figure}
+
+Se puede ver los reportes de una grupo empresa, también se puede descargar en formato CSV y PDF
+
+
+
+\subsection{Ver Reporte de calificaciones de grupo empresas}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{n ver calificaiones GE.png}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{ver calificaiones GE.png}
+        \caption{Reportes de grupo empresa}
+    \end{figure}
+
+Se puede ver los reportes de una grupo empresa, también se puede descargar en formato CSV y PDF
+
+
+\subsection{Ver Reporte de calificaciones de estudiante}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{n ver calificaiones estudi.png}
+    \end{figure}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{ver calificaciones de estudinetes.png}
+        \caption{Reportes de calificaciones estudiantes}
+    \end{figure}
+
+Se puede ver los reportes de una grupo empresa, también se puede descargar en formato CSV y PDF.
+
+
+
+\subsubsection{Cerrar sesión}
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=1\linewidth]{log out.png}
+    \end{figure}
+
+    Pulsar las tres barras esquina superior derecha, ahí se encontrara la Cerrar sesión
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Referencias}
+\begin{enumerate}
+    \item  Api Programming Innovators, \emph{API Manual Documentation Standard}.
+\end{enumerate}
+
+
+\end{document}
+
+
+%asdfasdfasdfsad
