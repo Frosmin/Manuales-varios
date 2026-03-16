@@ -1,0 +1,1153 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.3.1)  16 MAR 2026 19:21
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/home/simon/datos/umss/Manuales-varios/Manual_estudiante/main.tex
+(/home/simon/datos/umss/Manuales-varios/Manual_estudiante/main.tex
+LaTeX2e <2022-11-01> patch level 1
+L3 programming layer <2023-02-22> (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2022/07/02 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count185
+\c@section=\count186
+\c@subsection=\count187
+\c@subsubsection=\count188
+\c@paragraph=\count189
+\c@subparagraph=\count190
+\c@figure=\count191
+\c@table=\count192
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+) (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks16
+) (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+\Gm@cnth=\count193
+\Gm@cntv=\count194
+\c@Gm@tempcnt=\count195
+\Gm@bindingoffset=\dimen141
+\Gm@wd@mp=\dimen142
+\Gm@odd@mp=\dimen143
+\Gm@even@mp=\dimen144
+\Gm@layoutwidth=\dimen145
+\Gm@layoutheight=\dimen146
+\Gm@layouthoffset=\dimen147
+\Gm@layoutvoffset=\dimen148
+\Gm@dimlist=\toks17
+) (/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks18
+\inpenc@posthook=\toks19
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (/usr/share/texlive/texmf-dist/tex/latex/titling/titling.sty
+Package: titling 2009/09/04 v2.1d maketitle typesetting
+\thanksmarkwidth=\skip50
+\thanksmargin=\skip51
+\droptitle=\skip52
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/enumerate.sty
+Package: enumerate 2015/07/23 v3.00 enumerate extensions (DPC)
+\@enLab=\toks20
+) (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count196
+\float@exts=\toks21
+\float@box=\box51
+\@float@everytoks=\toks22
+\@floatcapt=\box52
+) (/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2022/11/09 v4.1 Extensive control of page headers and footers
+\f@nch@headwidth=\skip53
+\f@nch@O@elh=\skip54
+\f@nch@O@erh=\skip55
+\f@nch@O@olh=\skip56
+\f@nch@O@orh=\skip57
+\f@nch@O@elf=\skip58
+\f@nch@O@erf=\skip59
+\f@nch@O@olf=\skip60
+\f@nch@O@orf=\skip61
+) (/usr/share/texlive/texmf-dist/tex/latex/blindtext/blindtext.sty
+Package: blindtext 2012/01/06 V2.0 blindtext-Package
+ (/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+)
+\c@blindtext=\count197
+\c@Blindtext=\count198
+\c@blind@countparstart=\count199
+\blind@countxx=\count266
+\blindtext@numBlindtext=\count267
+\blind@countyy=\count268
+\c@blindlist=\count269
+\c@blindlistlevel=\count270
+\c@blindlist@level=\count271
+\blind@listitem=\count272
+\c@blind@listcount=\count273
+\c@blind@levelcount=\count274
+\blind@mathformula=\count275
+\blind@Mathformula=\count276
+\c@blind@randomcount=\count277
+\c@blind@randommax=\count278
+\c@blind@pangramcount=\count279
+\c@blind@pangrammax=\count280
+) (/usr/share/texlive/texmf-dist/tex/latex/lipsum/lipsum.sty (/usr/share/texlive/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty (/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2023-02-22 L3 programming layer (loader) 
+ (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2023-01-16 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count281
+\l__pdf_internal_box=\box53
+))
+Package: l3keys2e 2023-02-02 LaTeX2e option processing using LaTeX3 keys
+)
+Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
+\g__lipsum_par_int=\count282
+\l__lipsum_a_int=\count283
+\l__lipsum_b_int=\count284
+ (/usr/share/texlive/texmf-dist/tex/latex/lipsum/lipsum.ltd.tex)) (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2023/02/13 3.86 The Babel package
+\babel@savecnt=\count285
+\U@D=\dimen151
+\l@unhyphenated=\language85
+ (/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count286
+ (/usr/share/texlive/texmf-dist/tex/generic/babel-spanish/spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks23
+\es@quotdepth=\count287
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making . an active character on input line 675.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+)) (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 11.
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+Package: array 2022/09/04 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen152
+\ar@mcellbox=\box54
+\extrarowheight=\dimen153
+\NC@list=\toks24
+\extratabsurround=\skip62
+\backup@length=\skip63
+\ar@cellbox=\box55
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2020/01/15 v2.11c `tabularx' package (DPC)
+\TX@col@width=\dimen154
+\TX@old@table=\dimen155
+\TX@old@col=\dimen156
+\TX@target=\dimen157
+\TX@delta=\dimen158
+\TX@cols=\count288
+\TX@ftn=\toks25
+) (/usr/share/texlive/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2022/06/20 v1.0f Color table columns (DPC)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2022/01/06 v1.3d Standard LaTeX Color (DPC)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+\everycr=\toks26
+\minrowclearance=\skip64
+\rownum=\count289
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/bigstrut.sty
+Package: bigstrut 2021/03/15 v2.8 Provide larger struts in tabulars
+\bigstrutjot=\dimen159
+) (/usr/share/texlive/texmf-dist/tex/latex/lm/lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+) (/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+) (/usr/share/texlive/texmf-dist/tex/latex/wrapfig/wrapfig.sty
+\wrapoverhang=\dimen160
+\WF@size=\dimen161
+\c@WF@wrappedlines=\count290
+\WF@box=\box56
+\WF@everypar=\toks27
+Package: wrapfig 2003/01/31  v 3.6
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks28
+\pgfutil@tempdima=\dimen162
+\pgfutil@tempdimb=\dimen163
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box57
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks29
+\pgfkeys@temptoks=\toks30
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks31
+))
+\pgf@x=\dimen164
+\pgf@y=\dimen165
+\pgf@xa=\dimen166
+\pgf@ya=\dimen167
+\pgf@xb=\dimen168
+\pgf@yb=\dimen169
+\pgf@xc=\dimen170
+\pgf@yc=\dimen171
+\pgf@xd=\dimen172
+\pgf@yd=\dimen173
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count291
+\c@pgf@countb=\count292
+\c@pgf@countc=\count293
+\c@pgf@countd=\count294
+\t@pgf@toka=\toks32
+\t@pgf@tokb=\toks33
+\t@pgf@tokc=\toks34
+\pgf@sys@id@count=\count295
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count296
+\pgfsyssoftpath@bigbuffer@items=\count297
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2022/06/12 v2.14 LaTeX color extensions (UK)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 227.
+LaTeX Info: Redefining \color on input line 711.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1353.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1357.
+Package xcolor Info: Model `RGB' extended on input line 1369.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1371.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1372.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1373.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1374.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1375.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1376.
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen174
+\pgfmath@count=\count298
+\pgfmath@box=\box58
+\pgfmath@toks=\toks35
+\pgfmath@stack@operand=\toks36
+\pgfmath@stack@operation=\toks37
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count299
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen175
+\pgf@picmaxx=\dimen176
+\pgf@picminy=\dimen177
+\pgf@picmaxy=\dimen178
+\pgf@pathminx=\dimen179
+\pgf@pathmaxx=\dimen180
+\pgf@pathminy=\dimen181
+\pgf@pathmaxy=\dimen182
+\pgf@xx=\dimen183
+\pgf@xy=\dimen184
+\pgf@yx=\dimen185
+\pgf@yy=\dimen186
+\pgf@zx=\dimen187
+\pgf@zy=\dimen188
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen189
+\pgf@path@lasty=\dimen190
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen191
+\pgf@shorten@start@additional=\dimen192
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box59
+\pgf@hbox=\box60
+\pgf@layerbox@main=\box61
+\pgf@picture@serial@count=\count300
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen193
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen194
+\pgf@pt@y=\dimen195
+\pgf@pt@temp=\dimen196
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen197
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen198
+\pgf@sys@shading@range@num=\count301
+\pgf@shadingcount=\count302
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box62
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box63
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen199
+\pgf@nodesepend=\dimen256
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen257
+\pgffor@skip=\dimen258
+\pgffor@stack=\toks38
+\pgffor@toks=\toks39
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count303
+\pgfplotmarksize=\dimen259
+)
+\tikz@lastx=\dimen260
+\tikz@lasty=\dimen261
+\tikz@lastxsaved=\dimen262
+\tikz@lastysaved=\dimen263
+\tikz@lastmovetox=\dimen264
+\tikz@lastmovetoy=\dimen265
+\tikzleveldistance=\dimen266
+\tikzsiblingdistance=\dimen267
+\tikz@figbox=\box64
+\tikz@figbox@bg=\box65
+\tikz@tempbox=\box66
+\tikz@tempbox@bg=\box67
+\tikztreelevel=\count304
+\tikznumberofchildren=\count305
+\tikznumberofcurrentchild=\count306
+\tikz@fig@count=\count307
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count308
+\pgfmatrixcurrentcolumn=\count309
+\pgf@matrix@numberofcolumns=\count310
+)
+\tikz@expandcount=\count311
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/share/texlive/texmf-dist/tex/latex/imakeidx/imakeidx.sty
+Package: imakeidx 2016/10/15 v1.3e Package for typesetting indices in a synchronous mode
+ (/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+ (/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks40
+\XKV@tempa@toks=\toks41
+)
+\XKV@depth=\count312
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+) (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/multicol.sty
+Package: multicol 2021/11/30 v1.9d multicolumn formatting (FMi)
+\c@tracingmulticols=\count313
+\mult@box=\box68
+\multicol@leftmargin=\dimen268
+\c@unbalance=\count314
+\c@collectmore=\count315
+\doublecol@number=\count316
+\multicoltolerance=\count317
+\multicolpretolerance=\count318
+\full@width=\dimen269
+\page@free=\dimen270
+\premulticols=\dimen271
+\postmulticols=\dimen272
+\multicolsep=\skip65
+\multicolbaselineskip=\skip66
+\partial@page=\box69
+\last@line=\box70
+\maxbalancingoverflow=\dimen273
+\mult@rightbox=\box71
+\mult@grightbox=\box72
+\mult@firstbox=\box73
+\mult@gfirstbox=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\@tempa=\box99
+\@tempa=\box100
+\@tempa=\box101
+\@tempa=\box102
+\@tempa=\box103
+\@tempa=\box104
+\@tempa=\box105
+\@tempa=\box106
+\@tempa=\box107
+\@tempa=\box108
+\@tempa=\box109
+\@tempa=\box110
+\c@minrows=\count319
+\c@columnbadness=\count320
+\c@finalcolumnbadness=\count321
+\last@try=\dimen274
+\multicolovershoot=\dimen275
+\multicolundershoot=\dimen276
+\mult@nat@firstbox=\box111
+\colbreak@box=\box112
+\mc@col@check@num=\count322
+)) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty
+Package: times 2020/03/25 PSNFSS-v9.3 (SPQR) 
+)
+
+LaTeX Warning: \include should only be used after \begin{document} on input line 43.
+
+No file format.
+\main@idxfile=\write4
+\openout4 = `main.idx'.
+
+Writing index file main.idx
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 46.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptm.fd
+File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
+) (./main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: letterpaper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 472.03123pt, 71.13188pt)
+* v-part:(T,H,B)=(99.58464pt, 610.02708pt, 85.35826pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=472.03123pt
+* \textheight=610.02708pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-97.26999pt
+* \headheight=99.58464pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=44.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count323
+\scratchdimen=\dimen277
+\scratchbox=\box113
+\nofMPsegments=\count324
+\nofMParguments=\count325
+\everyMPshowfont=\toks42
+\MPscratchCnt=\count326
+\MPscratchDim=\dimen278
+\MPnumerator=\count327
+\makeMPintoPDFobject=\count328
+\everyMPtoPDFconversion=\toks43
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+<logo.png, id=4, 1027.84pt x 1027.84pt>
+File: logo.png Graphic file (type png)
+<use logo.png>
+Package pdftex.def Info: logo.png  used on input line 52.
+(pdftex.def)             Requested size: 188.8096pt x 188.79863pt.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 77.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+) [1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc} <./logo.png (PNG copy)>]
+No file main.toc.
+\tf@toc=\write5
+\openout5 = `main.toc'.
+
+No file main.lof.
+\tf@lof=\write6
+\openout6 = `main.lof'.
+
+<logo_largo.png, id=13, 980.91469pt x 308.65312pt>
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 96.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+[1 <./logo_largo.png>]
+<registrar estudiante.png, id=19, 455.45157pt x 435.12563pt>
+File: registrar estudiante.png Graphic file (type png)
+<use registrar estudiante.png>
+Package pdftex.def Info: registrar estudiante.png  used on input line 152.
+(pdftex.def)             Requested size: 236.01561pt x 225.48317pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 155.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [2]
+/home/simon/datos/umss/Manuales-varios/Manual_estudiante/main.tex:162: Undefined control sequence.
+l.162     Al menos una letra mayúscula (A-\Z
+                                             )
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/home/simon/datos/umss/Manuales-varios/Manual_estudiante/main.tex:164: Undefined control sequence.
+l.164     Al menos una letra minúscula (a-\z
+                                             ).
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no ^^B in font nullfont!
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--174
+
+ []
+
+<iniciar sesion.png, id=23, 317.68687pt x 284.56313pt>
+File: iniciar sesion.png Graphic file (type png)
+<use iniciar sesion.png>
+Package pdftex.def Info: iniciar sesion.png  used on input line 185.
+(pdftex.def)             Requested size: 236.01561pt x 211.41577pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 188.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+[3 <./registrar estudiante.png>]
+<n registrarse a un grupo empresa.png, id=28, 1028.84375pt x 419.5675pt>
+File: n registrarse a un grupo empresa.png Graphic file (type png)
+<use n registrarse a un grupo empresa.png>
+Package pdftex.def Info: n registrarse a un grupo empresa.png  used on input line 195.
+(pdftex.def)             Requested size: 236.01561pt x 96.24881pt.
+<Registrarse a un grupo TIS.png, id=29, 463.7325pt x 234.1247pt>
+File: Registrarse a un grupo TIS.png Graphic file (type png)
+<use Registrarse a un grupo TIS.png>
+Package pdftex.def Info: Registrarse a un grupo TIS.png  used on input line 199.
+(pdftex.def)             Requested size: 236.01561pt x 119.15907pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 202.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [4 <./iniciar sesion.png> <./n registrarse a un grupo empresa.png (PNG copy)>]
+<n crear empresa.png, id=34, 1016.29688pt x 571.38469pt>
+File: n crear empresa.png Graphic file (type png)
+<use n crear empresa.png>
+Package pdftex.def Info: n crear empresa.png  used on input line 212.
+(pdftex.def)             Requested size: 330.42041pt x 185.76756pt.
+<crear grupo empresa.png, id=35, 496.10344pt x 423.08063pt>
+File: crear grupo empresa.png Graphic file (type png)
+<use crear grupo empresa.png>
+Package pdftex.def Info: crear grupo empresa.png  used on input line 217.
+(pdftex.def)             Requested size: 330.42041pt x 281.78407pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 220.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [5 <./Registrarse a un grupo TIS.png> <./n crear empresa.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 229--233
+
+ []
+
+<n invitar estud.png, id=41, 1099.10625pt x 582.67688pt>
+File: n invitar estud.png Graphic file (type png)
+<use n invitar estud.png>
+Package pdftex.def Info: n invitar estud.png  used on input line 240.
+(pdftex.def)             Requested size: 424.82523pt x 225.21594pt.
+<invitar estu.png, id=42, 752.0597pt x 590.205pt>
+File: invitar estu.png Graphic file (type png)
+<use invitar estu.png>
+Package pdftex.def Info: invitar estu.png  used on input line 244.
+(pdftex.def)             Requested size: 472.03123pt x 370.45323pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 246.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+[6 <./crear grupo empresa.png>]
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 247.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [7 <./n invitar estud.png>]
+<n restirar invi.png, id=52, 952.30782pt x 635.37375pt>
+File: n restirar invi.png Graphic file (type png)
+<use n restirar invi.png>
+Package pdftex.def Info: n restirar invi.png  used on input line 254.
+(pdftex.def)             Requested size: 424.82523pt x 283.44331pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 256.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [8 <./invitar estu.png>]
+<retirar invitaciones.png, id=57, 741.52031pt x 337.26pt>
+File: retirar invitaciones.png Graphic file (type png)
+<use retirar invitaciones.png>
+Package pdftex.def Info: retirar invitaciones.png  used on input line 259.
+(pdftex.def)             Requested size: 472.03123pt x 214.69292pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 264.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [9 <./n restirar invi.png> <./retirar invitaciones.png>]
+<n ver invitaciones.png, id=63, 642.90187pt x 554.82281pt>
+File: n ver invitaciones.png Graphic file (type png)
+<use n ver invitaciones.png>
+Package pdftex.def Info: n ver invitaciones.png  used on input line 270.
+(pdftex.def)             Requested size: 330.42041pt x 285.15703pt.
+<ver invitaciones.png, id=64, 672.26157pt x 294.34969pt>
+File: ver invitaciones.png Graphic file (type png)
+<use ver invitaciones.png>
+Package pdftex.def Info: ver invitaciones.png  used on input line 275.
+(pdftex.def)             Requested size: 330.42041pt x 144.67276pt.
+<accpetar invitacion.png, id=65, 745.28438pt x 504.38437pt>
+File: accpetar invitacion.png Graphic file (type png)
+<use accpetar invitacion.png>
+Package pdftex.def Info: accpetar invitacion.png  used on input line 280.
+(pdftex.def)             Requested size: 330.42041pt x 223.61528pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 283.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [10 <./n ver invitaciones.png> <./ver invitaciones.png>]
+<n confirmar.png, id=71, 1179.65718pt x 615.80063pt>
+File: n confirmar.png Graphic file (type png)
+<use n confirmar.png>
+Package pdftex.def Info: n confirmar.png  used on input line 291.
+(pdftex.def)             Requested size: 330.42041pt x 172.48877pt.
+<confirmar integrantes.png, id=72, 476.53032pt x 545.78906pt>
+File: confirmar integrantes.png Graphic file (type png)
+<use confirmar integrantes.png>
+Package pdftex.def Info: confirmar integrantes.png  used on input line 295.
+(pdftex.def)             Requested size: 330.42041pt x 378.46034pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 298.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [11 <./accpetar invitacion.png> <./n confirmar.png>]
+<n agregar planificaion.png, id=78, 1126.96031pt x 682.04813pt>
+File: n agregar planificaion.png Graphic file (type png)
+<use n agregar planificaion.png>
+Package pdftex.def Info: n agregar planificaion.png  used on input line 303.
+(pdftex.def)             Requested size: 377.62642pt x 228.54218pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 305.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [12 <./confirmar integrantes.png>]
+<crear planificaion.png, id=84, 1373.88281pt x 592.46344pt>
+File: crear planificaion.png Graphic file (type png)
+<use crear planificaion.png>
+Package pdftex.def Info: crear planificaion.png  used on input line 309.
+(pdftex.def)             Requested size: 472.03123pt x 203.55032pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 319.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [13 <./n agregar planificaion.png> <./crear planificaion.png>]
+<n ver planificaion.png, id=90, 891.33pt x 619.56468pt>
+File: n ver planificaion.png Graphic file (type png)
+<use n ver planificaion.png>
+Package pdftex.def Info: n ver planificaion.png  used on input line 335.
+(pdftex.def)             Requested size: 377.62642pt x 262.4843pt.
+<ver planificaion.png, id=91, 928.21782pt x 635.37375pt>
+File: ver planificaion.png Graphic file (type png)
+<use ver planificaion.png>
+Package pdftex.def Info: ver planificaion.png  used on input line 340.
+(pdftex.def)             Requested size: 377.62642pt x 258.48836pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 343.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [14 <./n ver planificaion.png>]
+<autoevalucion.png, id=96, 1182.66844pt x 405.01312pt>
+File: autoevalucion.png Graphic file (type png)
+<use autoevalucion.png>
+Package pdftex.def Info: autoevalucion.png  used on input line 348.
+(pdftex.def)             Requested size: 377.62642pt x 129.31638pt.
+<n autoevaluacion.png, id=97, 891.33pt x 619.56468pt>
+File: n autoevaluacion.png Graphic file (type png)
+<use n autoevaluacion.png>
+Package pdftex.def Info: n autoevaluacion.png  used on input line 357.
+(pdftex.def)             Requested size: 330.42041pt x 229.67021pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 360.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [15 <./ver planificaion.png> <./autoevalucion.png>]
+<n pares.png, id=103, 777.65532pt x 509.65407pt>
+File: n pares.png Graphic file (type png)
+<use n pares.png>
+Package pdftex.def Info: n pares.png  used on input line 364.
+(pdftex.def)             Requested size: 330.42041pt x 216.54956pt.
+<n cruzada.png, id=104, 811.53188pt x 612.78937pt>
+File: n cruzada.png Graphic file (type png)
+<use n cruzada.png>
+Package pdftex.def Info: n cruzada.png  used on input line 371.
+(pdftex.def)             Requested size: 330.42041pt x 249.50609pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 374.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [16 <./n autoevaluacion.png> <./n pares.png>]
+<log out.png, id=110, 1429.59094pt x 661.72218pt>
+File: log out.png Graphic file (type png)
+<use log out.png>
+Package pdftex.def Info: log out.png  used on input line 382.
+(pdftex.def)             Requested size: 424.82523pt x 196.64014pt.
+<baja.png, id=111, 849.92531pt x 681.29532pt>
+File: baja.png Graphic file (type png)
+<use baja.png>
+Package pdftex.def Info: baja.png  used on input line 391.
+(pdftex.def)             Requested size: 424.82523pt x 340.54286pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 393.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [17 <./n cruzada.png> <./log out.png>]
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 395.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [18 <./baja.png>]
+<abandonar empresa.png, id=122, 1048.66782pt x 702.37407pt>
+File: abandonar empresa.png Graphic file (type png)
+<use abandonar empresa.png>
+Package pdftex.def Info: abandonar empresa.png  used on input line 401.
+(pdftex.def)             Requested size: 424.82523pt x 284.53496pt.
+<expulsar.png, id=123, 777.65532pt x 509.65407pt>
+File: expulsar.png Graphic file (type png)
+<use expulsar.png>
+Package pdftex.def Info: expulsar.png  used on input line 410.
+(pdftex.def)             Requested size: 424.82523pt x 278.42863pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 413.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [19 <./abandonar empresa.png>]
+<registrar docente.png, id=128, 452.4403pt x 494.59781pt>
+File: registrar docente.png Graphic file (type png)
+<use registrar docente.png>
+Package pdftex.def Info: registrar docente.png  used on input line 434.
+(pdftex.def)             Requested size: 330.42041pt x 361.20433pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 437.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [20 <./expulsar.png>]
+/home/simon/datos/umss/Manuales-varios/Manual_estudiante/main.tex:444: Undefined control sequence.
+l.444     Al menos una letra mayúscula (A-\Z
+                                             )
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/home/simon/datos/umss/Manuales-varios/Manual_estudiante/main.tex:446: Undefined control sequence.
+l.446     Al menos una letra minúscula (a-\z
+                                             ).
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no ^^B in font nullfont!
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 453.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+[21 <./registrar docente.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 455--456
+
+ []
+
+
+Overfull \hbox (0.41347pt too wide) in paragraph at lines 457--458
+[]\OT1/ptm/m/n/12 El co-rreo usa-do tie-ne que ser una co-rreo ins-ti-tu-cio-nal de es-tu-dian-te Ejem-plo @fcyt.umss.edu.bo. 
+ []
+
+<inciar secion.png, id=137, 339.51843pt x 290.58563pt>
+File: inciar secion.png Graphic file (type png)
+<use inciar secion.png>
+Package pdftex.def Info: inciar secion.png  used on input line 467.
+(pdftex.def)             Requested size: 236.01561pt x 201.99854pt.
+<n periodo.png, id=138, 1443.14156pt x 460.72125pt>
+File: n periodo.png Graphic file (type png)
+<use n periodo.png>
+Package pdftex.def Info: n periodo.png  used on input line 477.
+(pdftex.def)             Requested size: 472.03123pt x 150.69574pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 479.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+[22 <./inciar secion.png>]
+<periodo.png, id=143, 457.71pt x 507.39563pt>
+File: periodo.png Graphic file (type png)
+<use periodo.png>
+Package pdftex.def Info: periodo.png  used on input line 482.
+(pdftex.def)             Requested size: 377.62642pt x 418.63753pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 485.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [23 <./n periodo.png>]
+<lista de periodos.png, id=148, 915.42pt x 339.51843pt>
+File: lista de periodos.png Graphic file (type png)
+<use lista de periodos.png>
+Package pdftex.def Info: lista de periodos.png  used on input line 500.
+(pdftex.def)             Requested size: 472.03123pt x 175.06894pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 502.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [24 <./periodo.png>]
+<n solicitudes.png, id=154, 1293.33188pt x 684.30656pt>
+File: n solicitudes.png Graphic file (type png)
+<use n solicitudes.png>
+Package pdftex.def Info: n solicitudes.png  used on input line 508.
+(pdftex.def)             Requested size: 330.42041pt x 174.82477pt.
+<ver solicitudes de creacion ge.png, id=155, 731.73375pt x 391.4625pt>
+File: ver solicitudes de creacion ge.png Graphic file (type png)
+<use ver solicitudes de creacion ge.png>
+Package pdftex.def Info: ver solicitudes de creacion ge.png  used on input line 512.
+(pdftex.def)             Requested size: 330.42041pt x 176.76576pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 514.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [25 <./lista de periodos.png> <./n solicitudes.png>]
+<aceptar creacio de ge.png, id=161, 767.86874pt x 529.98pt>
+File: aceptar creacio de ge.png Graphic file (type png)
+<use aceptar creacio de ge.png>
+Package pdftex.def Info: aceptar creacio de ge.png  used on input line 517.
+(pdftex.def)             Requested size: 377.62642pt x 260.63861pt.
+<n seguimientp.png, id=162, 1129.21875pt x 682.04813pt>
+File: n seguimientp.png Graphic file (type png)
+<use n seguimientp.png>
+Package pdftex.def Info: n seguimientp.png  used on input line 530.
+(pdftex.def)             Requested size: 472.03123pt x 285.10532pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 532.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [26 <./ver solicitudes de creacion ge.png> <./aceptar creacio de ge.png>]
+<lista seguimiento.png, id=168, 827.34094pt x 444.91219pt>
+File: lista seguimiento.png Graphic file (type png)
+<use lista seguimiento.png>
+Package pdftex.def Info: lista seguimiento.png  used on input line 535.
+(pdftex.def)             Requested size: 472.03123pt x 253.84697pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 537.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [27 <./n seguimientp.png>]
+<detalles.png, id=173, 1113.40968pt x 671.50874pt>
+File: detalles.png Graphic file (type png)
+<use detalles.png>
+Package pdftex.def Info: detalles.png  used on input line 540.
+(pdftex.def)             Requested size: 472.03123pt x 284.68556pt.
+<detalles planificion.png, id=174, 1113.40968pt x 671.50874pt>
+File: detalles planificion.png Graphic file (type png)
+<use detalles planificion.png>
+Package pdftex.def Info: detalles planificion.png  used on input line 550.
+(pdftex.def)             Requested size: 377.62642pt x 227.7464pt.
+File: ver planificaion.png Graphic file (type png)
+<use ver planificaion.png>
+Package pdftex.def Info: ver planificaion.png  used on input line 554.
+(pdftex.def)             Requested size: 472.03123pt x 323.1153pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 556.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [28 <./lista seguimiento.png> <./detalles.png>]
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 557.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [29 <./detalles planificion.png>]
+<detalles seguimineto .png, id=184, 1113.40968pt x 671.50874pt>
+File: detalles seguimineto .png Graphic file (type png)
+<use detalles seguimineto .png>
+Package pdftex.def Info: detalles seguimineto .png  used on input line 564.
+(pdftex.def)             Requested size: 377.62642pt x 227.7464pt.
+<seuimiento semanal 2.png, id=185, 956.82469pt x 559.33969pt>
+File: seuimiento semanal 2.png Graphic file (type png)
+<use seuimiento semanal 2.png>
+Package pdftex.def Info: seuimiento semanal 2.png  used on input line 568.
+(pdftex.def)             Requested size: 472.03123pt x 275.93944pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 570.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [30]
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 573.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [31 <./detalles seguimineto .png> <./seuimiento semanal 2.png>]
+<detalles validacion.png, id=195, 1113.40968pt x 671.50874pt>
+File: detalles validacion.png Graphic file (type png)
+<use detalles validacion.png>
+Package pdftex.def Info: detalles validacion.png  used on input line 580.
+(pdftex.def)             Requested size: 377.62642pt x 227.7464pt.
+<validacion hito.png, id=196, 914.66719pt x 551.05875pt>
+File: validacion hito.png Graphic file (type png)
+<use validacion hito.png>
+Package pdftex.def Info: validacion hito.png  used on input line 584.
+(pdftex.def)             Requested size: 472.03123pt x 284.3828pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 587.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [32 <./detalles validacion.png>]
+<n plantilla.png, id=201, 1336.995pt x 699.36281pt>
+File: n plantilla.png Graphic file (type png)
+<use n plantilla.png>
+Package pdftex.def Info: n plantilla.png  used on input line 598.
+(pdftex.def)             Requested size: 330.42041pt x 172.83405pt.
+<crear plantilla.png, id=202, 1157.07281pt x 691.83469pt>
+File: crear plantilla.png Graphic file (type png)
+<use crear plantilla.png>
+Package pdftex.def Info: crear plantilla.png  used on input line 602.
+(pdftex.def)             Requested size: 472.03123pt x 282.22893pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 604.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [33 <./validacion hito.png>]
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 614.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [34 <./n plantilla.png> <./crear plantilla.png>]
+<n crear evaluacion.png, id=212, 1336.995pt x 699.36281pt>
+File: n crear evaluacion.png Graphic file (type png)
+<use n crear evaluacion.png>
+Package pdftex.def Info: n crear evaluacion.png  used on input line 632.
+(pdftex.def)             Requested size: 330.42041pt x 172.83405pt.
+<Crear evaluacion.png, id=213, 499.11469pt x 429.85594pt>
+File: Crear evaluacion.png Graphic file (type png)
+<use Crear evaluacion.png>
+Package pdftex.def Info: Crear evaluacion.png  used on input line 637.
+(pdftex.def)             Requested size: 377.62642pt x 325.2378pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 640.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [35 <./n crear evaluacion.png>]
+<n ver resportes.png, id=218, 1309.89375pt x 673.01437pt>
+File: n ver resportes.png Graphic file (type png)
+<use n ver resportes.png>
+Package pdftex.def Info: n ver resportes.png  used on input line 661.
+(pdftex.def)             Requested size: 377.62642pt x 194.019pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 663.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [36 <./Crear evaluacion.png>]
+<verReportes.png, id=224, 892.08281pt x 408.77719pt>
+File: verReportes.png Graphic file (type png)
+<use verReportes.png>
+Package pdftex.def Info: verReportes.png  used on input line 666.
+(pdftex.def)             Requested size: 377.62642pt x 173.03876pt.
+<n ver calificaiones GE.png, id=225, 1309.89375pt x 673.01437pt>
+File: n ver calificaiones GE.png Graphic file (type png)
+<use n ver calificaiones GE.png>
+Package pdftex.def Info: n ver calificaiones GE.png  used on input line 678.
+(pdftex.def)             Requested size: 377.62642pt x 194.019pt.
+<ver calificaiones GE.png, id=226, 1395.71437pt x 285.31593pt>
+File: ver calificaiones GE.png Graphic file (type png)
+<use ver calificaiones GE.png>
+Package pdftex.def Info: ver calificaiones GE.png  used on input line 682.
+(pdftex.def)             Requested size: 424.82523pt x 86.84491pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 684.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [37 <./n ver resportes.png> <./verReportes.png>]
+<n ver calificaiones estudi.png, id=232, 1309.89375pt x 673.01437pt>
+File: n ver calificaiones estudi.png Graphic file (type png)
+<use n ver calificaiones estudi.png>
+Package pdftex.def Info: n ver calificaiones estudi.png  used on input line 693.
+(pdftex.def)             Requested size: 377.62642pt x 194.019pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 695.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [38 <./n ver calificaiones GE.png> <./ver calificaiones GE.png>]
+<ver calificaciones de estudinetes.png, id=238, 1370.11874pt x 294.34969pt>
+File: ver calificaciones de estudinetes.png Graphic file (type png)
+<use ver calificaciones de estudinetes.png>
+Package pdftex.def Info: ver calificaciones de estudinetes.png  used on input line 698.
+(pdftex.def)             Requested size: 472.03123pt x 101.40701pt.
+File: log out.png Graphic file (type png)
+<use log out.png>
+Package pdftex.def Info: log out.png  used on input line 710.
+(pdftex.def)             Requested size: 472.03123pt x 218.49016pt.
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 712.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [39 <./n ver calificaiones estudi.png> <./ver calificaciones de estudinetes.png>]
+File: logo_largo.png Graphic file (type png)
+<use logo_largo.png>
+Package pdftex.def Info: logo_largo.png  used on input line 753.
+(pdftex.def)             Requested size: 165.2138pt x 51.98523pt.
+ [40] (./main.aux
+LaTeX Info: Redefining \. on input line 8.
+LaTeX Info: Redefining \% on input line 8.
+) ) 
+Here is how much of TeX's memory you used:
+ 16227 strings out of 476041
+ 329067 string characters out of 5793175
+ 1861388 words of memory out of 6000000
+ 36311 multiletter control sequences out of 15000+600000
+ 530439 words of font info for 57 fonts, out of 8000000 for 9000
+ 1137 hyphenation exceptions out of 8191
+ 84i,16n,89p,463b,448s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (41 pages, 3202283 bytes).
+PDF statistics:
+ 266 PDF objects out of 1000 (max. 8388607)
+ 107 compressed objects within 2 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 288 words of extra memory for PDF output out of 10000 (max. 10000000)
+

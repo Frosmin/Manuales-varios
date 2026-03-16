@@ -1,0 +1,44 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Introducción}{2}{}%
+\contentsline {subsection}{\numberline {1.1}Descripción de la audiencia}{2}{}%
+\contentsline {subsubsection}{\numberline {1.1.1}Nivel de experiencia esperado}{2}{}%
+\contentsline {subsubsection}{\numberline {1.1.2}Formación previa}{2}{}%
+\contentsline {subsection}{\numberline {1.2}Instrucciones de reporte de problemas}{2}{}%
+\contentsline {section}{\numberline {2}Estudiante}{2}{}%
+\contentsline {subsection}{\numberline {2.1}Registrar Estudiante}{3}{}%
+\contentsline {subsubsection}{\numberline {2.1.1}Crear contraseña}{3}{}%
+\contentsline {subsection}{\numberline {2.2}Iniciar sesión}{4}{}%
+\contentsline {subsection}{\numberline {2.3}Registrarse a un grupo TIS}{4}{}%
+\contentsline {section}{\numberline {3}Grupo empresa}{5}{}%
+\contentsline {subsection}{\numberline {3.1}Crear grupo Empresa}{5}{}%
+\contentsline {subsection}{\numberline {3.2}Invitar a la grupo empresa}{7}{}%
+\contentsline {subsection}{\numberline {3.3}Retirar invitaciones a estudiantes invitados}{9}{}%
+\contentsline {subsection}{\numberline {3.4}Aceptar/Rechazar invitaciones}{10}{}%
+\contentsline {subsection}{\numberline {3.5}Confirmar integrantes de grupo empresa}{11}{}%
+\contentsline {subsection}{\numberline {3.6}Agregar planificación/Editar}{13}{}%
+\contentsline {subsection}{\numberline {3.7}Ver planificaron}{14}{}%
+\contentsline {subsection}{\numberline {3.8}Resolver Evaluación}{15}{}%
+\contentsline {subsubsection}{\numberline {3.8.1}Autoevaluación}{16}{}%
+\contentsline {subsubsection}{\numberline {3.8.2}Pares}{16}{}%
+\contentsline {subsubsection}{\numberline {3.8.3}Cruzada}{17}{}%
+\contentsline {subsubsection}{\numberline {3.8.4}Cerrar sesión}{17}{}%
+\contentsline {subsubsection}{\numberline {3.8.5}Darse de baja}{18}{}%
+\contentsline {subsubsection}{\numberline {3.8.6}Abandonar empresa}{19}{}%
+\contentsline {subsubsection}{\numberline {3.8.7}Expulsar miembro de la grupo empresa}{19}{}%
+\contentsline {section}{\numberline {4}Docente}{21}{}%
+\contentsline {subsection}{\numberline {4.1}Registrar Docente}{21}{}%
+\contentsline {subsubsection}{\numberline {4.1.1}Crear contraseña}{21}{}%
+\contentsline {subsection}{\numberline {4.2}Iniciar sesión}{22}{}%
+\contentsline {subsection}{\numberline {4.3}Crear periodo académico}{22}{}%
+\contentsline {subsection}{\numberline {4.4}aceptar/rechazar solicitudes de creación GE}{25}{}%
+\contentsline {subsection}{\numberline {4.5}Seguimiento semanal de grupo empresa}{27}{}%
+\contentsline {subsection}{\numberline {4.6}Ver planificación}{29}{}%
+\contentsline {subsection}{\numberline {4.7}Seguimiento semanal}{31}{}%
+\contentsline {subsubsection}{\numberline {4.7.1}Validación de hito}{32}{}%
+\contentsline {subsection}{\numberline {4.8}Crear plantilla de evaluación}{34}{}%
+\contentsline {subsection}{\numberline {4.9}Crear evaluación}{35}{}%
+\contentsline {subsection}{\numberline {4.10}Ver Reporte de evaluaciones semanales}{37}{}%
+\contentsline {subsection}{\numberline {4.11}Ver Reporte de calificaciones de grupo empresas}{38}{}%
+\contentsline {subsection}{\numberline {4.12}Ver Reporte de calificaciones de estudiante}{39}{}%
+\contentsline {subsubsection}{\numberline {4.12.1}Cerrar sesión}{40}{}%
+\contentsline {section}{\numberline {5}Referencias}{40}{}%
